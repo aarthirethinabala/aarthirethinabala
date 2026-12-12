@@ -27,6 +27,9 @@ Designed a PCB interface for an Arduino-based monitoring system using multiple g
 ### [ESP32 Development Board PCB](https://github.com/aarthirethinabala/ESP32-Dev-Board)
 Custom ESP32 development board designed and routed in KiCad, featuring USB-UART communication, power regulation, boot/reset controls, and GPIO headers.
 
+### [Round-Robin Bus Arbiter Verilog](https://github.com/aarthirethinabala/Round-Robin-Bus-Arbiter-Verilog)
+Designed and simulated a Round-Robin Bus Arbiter using Verilog/System Verilog, including designing and testbench verification.
+
 ## Tools and Technologies
 'KiCad' 'Arduino' 'ESP32' 'LoRa' 'Verilog' 'SystemVerilog' 'C' 'Python'
 
